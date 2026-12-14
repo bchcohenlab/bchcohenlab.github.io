@@ -21,7 +21,7 @@ journal: "Annals of Neurology"
 doi: "10.1002/ana.26551"
 pmid: "36394118"
 pmcid: "PMC9974824"
-citations: 13
+citations: 14
 isMenteePaper: true
 menteeFirstAuthor: false
 cohenFirstOrSenior: true

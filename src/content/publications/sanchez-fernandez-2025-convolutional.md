@@ -21,7 +21,7 @@ authors:
   - "Warfield SK"
   - "Peters J"
 year: 2025
-citations: 1
+citations: 2
 areas: ["tsc-epilepsy", "methods", "lesion-derived"]
 scholarUrl: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=P9Z-BEcAAAAJ&pagesize=100&citation_for_view=P9Z-BEcAAAAJ:ye4kPcJQO24C"
 journal: "Epilepsia"
