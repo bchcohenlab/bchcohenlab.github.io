@@ -22,7 +22,7 @@ journal: "Epilepsia"
 doi: "10.1111/epi.17900"
 pmid: "38317356"
 pmcid: "PMC11018499"
-citations: 7
+citations: 8
 isMenteePaper: false
 menteeFirstAuthor: false
 cohenFirstOrSenior: false
